@@ -5,6 +5,16 @@
 	(uuid "401d084c-7926-43eb-9f0c-65b5ea5f7c78")
 	(paper "A4")
 	(lib_symbols)
+	(text "igpt module"
+		(exclude_from_sim no)
+		(at 216.154 50.038 0)
+		(effects
+			(font
+				(size 12.7 12.7)
+			)
+		)
+		(uuid "1e00638a-3b61-4bfa-b705-4ef1a0dd8b00")
+	)
 	(text "edge plating"
 		(exclude_from_sim no)
 		(at 218.694 32.766 0)
